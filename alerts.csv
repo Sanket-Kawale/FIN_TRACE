@@ -1,0 +1,21 @@
+alert_id,customer_id,alert_type,triggered_rule
+A0001,C041,Rapid Movement,Rapid outward transfer after deposit
+A0002,C040,Structuring,Large transaction spike
+A0003,C003,Offshore Transfer,Large transaction spike
+A0004,C012,Structuring,Multiple deposits below threshold
+A0005,C007,Rapid Movement,Large transaction spike
+A0006,C005,Structuring,Large transaction spike
+A0007,C009,High Risk Geography,Large transaction spike
+A0008,C003,High Risk Geography,Rapid outward transfer after deposit
+A0009,C010,Rapid Movement,Rapid outward transfer after deposit
+A0010,C034,High Risk Geography,Multiple deposits below threshold
+A0011,C045,High Risk Geography,Large transaction spike
+A0012,C007,Rapid Movement,Multiple deposits below threshold
+A0013,C013,Rapid Movement,Large transaction spike
+A0014,C018,High Risk Geography,Rapid outward transfer after deposit
+A0015,C028,Rapid Movement,Large transaction spike
+A0016,C014,High Risk Geography,Rapid outward transfer after deposit
+A0017,C034,Offshore Transfer,Large transaction spike
+A0018,C020,Rapid Movement,Multiple deposits below threshold
+A0019,C012,Offshore Transfer,Large transaction spike
+A0020,C026,High Risk Geography,Large transaction spike

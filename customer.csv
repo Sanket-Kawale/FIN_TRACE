@@ -1,0 +1,51 @@
+customer_id,name,risk_rating,occupation,country
+C001,Kelly Mcmahon,High,Business Owner,USA
+C002,Thomas Munoz,High,Freelancer,India
+C003,Anne Armstrong,Medium,Real Estate Agent,Singapore
+C004,Robin Wade,Low,Real Estate Agent,UAE
+C005,Dillon Simmons,Low,Trader,UAE
+C006,Steven Anderson,Low,Business Owner,India
+C007,Diane Parker,Low,Real Estate Agent,India
+C008,Ryan Holland,Medium,Consultant,India
+C009,Jessica Mendez,High,Business Owner,USA
+C010,Dave Nunez MD,Low,Freelancer,UAE
+C011,Amy Smith,Low,Business Owner,Singapore
+C012,Albert Mccullough,Low,Freelancer,UAE
+C013,Connie Allen,Low,Consultant,UAE
+C014,Justin Gilbert,Low,Business Owner,Singapore
+C015,Kylie Powers,Medium,Freelancer,Singapore
+C016,Logan Brown,Low,Freelancer,UK
+C017,Sarah Marks,Low,Real Estate Agent,UK
+C018,Shane Jones,Low,Business Owner,USA
+C019,Robert Sanchez,High,Trader,USA
+C020,Wanda Mora,High,Trader,Singapore
+C021,Megan Young,Medium,Consultant,UK
+C022,Christopher Robinson,Low,Business Owner,India
+C023,Phillip Pham,Medium,Real Estate Agent,UK
+C024,Dr. Megan Roberts,High,Consultant,Singapore
+C025,Michelle Mitchell,Medium,Real Estate Agent,Singapore
+C026,Chad Gentry,Low,Consultant,USA
+C027,Toni Jones,Medium,Trader,USA
+C028,Michael Andrews,Low,Freelancer,USA
+C029,Teresa Pierce,Low,Business Owner,UAE
+C030,Daniel Young,High,Trader,UAE
+C031,John Austin III,High,Freelancer,UAE
+C032,Matthew Fox,Low,Consultant,UAE
+C033,Courtney Campbell,Low,Freelancer,UK
+C034,Joseph Landry,Medium,Freelancer,India
+C035,Mary Little,High,Consultant,Singapore
+C036,Monica Collins,Medium,Business Owner,USA
+C037,Chelsea Smith,Low,Trader,India
+C038,Benjamin Lowe,Medium,Freelancer,Singapore
+C039,Jesse Wilson,High,Trader,UK
+C040,Joshua Harrison DVM,Low,Business Owner,USA
+C041,Jessica Khan,High,Consultant,Singapore
+C042,Amanda Morrison,High,Trader,India
+C043,Trevor Hernandez,Medium,Real Estate Agent,UAE
+C044,Troy Santos,Low,Real Estate Agent,India
+C045,Rachel Fisher,Medium,Real Estate Agent,Singapore
+C046,Evan Silva,Medium,Business Owner,UK
+C047,Katie Jordan,Low,Real Estate Agent,UK
+C048,David Hubbard,High,Consultant,UAE
+C049,Michelle Thomas,Medium,Freelancer,Singapore
+C050,Joseph Castaneda,Medium,Consultant,USA
