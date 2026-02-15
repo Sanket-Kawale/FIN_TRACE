@@ -1,0 +1,7 @@
+customer_id,type,amount,country
+1,credit,100000,India
+1,credit,120000,India
+1,credit,90000,India
+1,debit,200000,UAE
+2,credit,5000,India
+2,debit,2000,India

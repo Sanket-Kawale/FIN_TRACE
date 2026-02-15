@@ -1,0 +1,66 @@
+[
+    {
+        "case_id": "A0014",
+        "customer": "Shane Jones",
+        "risk_score": 65,
+        "typology": "No clear laundering typology detected.",
+        "summary": "Cross-border fund movement detected.",
+        "timestamp": "2026-02-14T22:00:27.766589"
+    },
+    {
+        "case_id": "A0015",
+        "customer": "Michael Andrews",
+        "risk_score": 80,
+        "typology": "No clear laundering typology detected.",
+        "summary": "Cross-border fund movement detected.",
+        "timestamp": "2026-02-14T22:00:41.967997"
+    },
+    {
+        "case_id": "A0001",
+        "customer": "Jessica Khan",
+        "risk_score": 85,
+        "typology": "Possible mule account \u2014 large value rapid movement.",
+        "summary": "Unusually high value transaction inconsistent with customer profile.",
+        "timestamp": "2026-02-14T22:02:27.079330"
+    },
+    {
+        "case_id": "A0005",
+        "customer": "Diane Parker",
+        "risk_score": 80,
+        "typology": "Layering behaviour detected \u2014 funds moved across multiple jurisdictions.",
+        "summary": "Cross-border fund movement detected.",
+        "timestamp": "2026-02-14T22:03:21.933062"
+    },
+    {
+        "case_id": "A0020",
+        "customer": "Chad Gentry",
+        "risk_score": 65,
+        "typology": "Layering behaviour detected \u2014 funds moved across multiple jurisdictions.",
+        "summary": "Cross-border fund movement detected.",
+        "timestamp": "2026-02-14T22:03:39.585788"
+    },
+    {
+        "case_id": "A0001",
+        "customer": "Jessica Khan",
+        "risk_score": 85,
+        "typology": "Possible mule account \u2014 large value rapid movement.",
+        "summary": "Unusually high value transaction inconsistent with customer profile.",
+        "timestamp": "2026-02-14T22:16:17.179022"
+    },
+    {
+        "case_id": "A0001",
+        "customer": "Jessica Khan",
+        "risk_score": 85,
+        "typology": "Possible mule account \u2014 large value rapid movement.",
+        "summary": "Unusually high value transaction inconsistent with customer profile.",
+        "timestamp": "2026-02-14T22:26:51.573416"
+    },
+    {
+        "case_id": "A0001",
+        "customer": "Jessica Khan",
+        "risk_score": 85,
+        "typology": "Possible mule account \u2014 large value rapid movement.",
+        "summary": "Unusually high value transaction inconsistent with customer profile.",
+        "timestamp": "2026-02-14T22:31:51.375907"
+    }
+]
