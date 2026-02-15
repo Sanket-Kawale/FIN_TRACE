@@ -1,0 +1,15 @@
+{
+    "case": "case1",
+    "typology": "Potential layering activity",
+    "evidence": [
+        "Large number of incoming transfers",
+        "International transfer detected"
+    ],
+    "evidence_mapping": {
+        "Large number of incoming transfers": "3 credit transactions detected",
+        "International transfer detected": "Transactions found in countries: ['UAE']"
+    },
+    "prompt": "\nYou are an AML compliance officer.\n\nWrite a concise Suspicious Activity Report (SAR).\n\nRules:\n- Do NOT repeat paragraphs\n- Max 300 words\n- Professional regulatory tone\n- Use sections: Customer, Summary, Suspicion, Recommendation\n- No extra disclaimers\n\nCustomer:\n{'customer_id': 1, 'name': 'Rahul', 'risk': 'Low'}\n\nTransaction Summary:\n\nTotal amount: 510000\nIncoming transfers: 3\nCountries involved: ['UAE', 'India']\n\n\nIndicators:\n{'typology': 'Potential layering activity', 'evidence': ['Large number of incoming transfers', 'International transfer detected'], 'mapping': {'Large number of incoming transfers': '3 credit transactions detected', 'International transfer detected': \"Transactions found in countries: ['UAE']\"}}\n",
+    "output": "Suspicious Activity Report (SAR)\n\nCustomer:\nRahul, customer ID 1, risk level: Low\n\nTransaction Summary:\n\nTotal amount: $510,000\nIncoming transfers: 3\nCountries involved: UAE and India\n\nSummary:\nA customer with a low risk profile has conducted transactions totaling $510,000. The majority of these transactions (3) are incoming transfers from the UAE to India.\n\nSuspicion:\nThe large number of incoming transfers and international transfer detected may indicate potential layering activity. This type of activity is often used to disguise the source of funds or to move money through a complex network of transactions to avoid detection.\n\nRecommendation:\nFurther investigation is required to determine the legitimacy of these transactions. I recommend reviewing the customer's account history, conducting additional due diligence on the customer and their business, and monitoring future transactions for any suspicious activity.",
+    "time": "2026-02-15 01:30:56.976032"
+}

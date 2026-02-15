@@ -1,0 +1,22 @@
+SUSPICIOUS ACTIVITY REPORT
+========================================
+
+Suspicious Activity Report (SAR)
+
+Customer:
+Rahul, customer ID 1, risk level: Low
+
+Transaction Summary:
+
+Total amount: $510,000
+Incoming transfers: 3
+Countries involved: UAE and India
+
+Summary:
+A customer with a low risk profile has conducted transactions totaling $510,000. The majority of these transactions (3) are incoming transfers from the UAE to India.
+
+Suspicion:
+The large number of incoming transfers and international transfer detected may indicate potential layering activity. This type of activity is often used to disguise the source of funds or to move money through a complex network of transactions to avoid detection.
+
+Recommendation:
+Further investigation is required to determine the legitimacy of these transactions. I recommend reviewing the customer's account history, conducting additional due diligence on the customer and their business, and monitoring future transactions for any suspicious activity.
